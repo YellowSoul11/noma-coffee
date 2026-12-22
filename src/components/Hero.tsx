@@ -1,9 +1,9 @@
 import { useEffect, useRef, useState } from 'react'
 import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion'
 import heroVideo from '../assets/video/hero-coffee.mp4'
+// first frame of the video, shown while it loads
+import heroPoster from '../assets/images/hero-poster.jpg'
 
-// Optional poster frame — drop a file at public/hero-poster.jpg to enable it.
-const heroPoster = '/hero-poster.jpg'
 
 // Timing (seconds) matched to the hero video's narrative beats.
 // The clip runs ~4s total, so the reveal is timed just after the splash,

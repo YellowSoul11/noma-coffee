@@ -13,7 +13,7 @@ const CONTACT_REASONS = [
 ]
 
 const INFO_ROWS = [
-  { label: 'Email', value: 'hello@nomacoffee.com' },
+  { label: 'Email', value: 'hello@example.com' },
   { label: 'Location', value: 'Specialty Coffee Studio' },
   { label: 'Hours', value: 'Sunday–Thursday, 09:00–17:00' },
 ]
