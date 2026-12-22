@@ -11,9 +11,27 @@
       href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@300;400;500&display=swap"
       rel="stylesheet"
     />
+    <!-- Portfolio concept, not a real business: keep it out of search results -->
+    <meta name="robots" content="noindex" />
+    <style>
+      .concept-tag {
+        position: fixed; left: max(12px, env(safe-area-inset-left)); bottom: max(12px, env(safe-area-inset-bottom)); z-index: 45;
+        display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 0 14px; border-radius: 999px;
+        background: rgb(21 19 17 / 0.92); border: 1px solid rgb(255 249 237 / 0.28); color: #fff9ed;
+        font: 500 13px/1 Inter, system-ui, sans-serif; letter-spacing: 0; text-decoration: none;
+      }
+      .concept-tag::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #aa98ff; }
+      #root footer { padding-bottom: 72px; }
+      @media (max-width: 640px) { .concept-tag { min-height: 32px; padding: 0 12px; font-size: 12px; } .concept-tag span + span { display: none; } }
+      .concept-tag:hover { border-color: #aa98ff; }
+      .concept-tag:focus-visible { outline: 2px solid #aa98ff; outline-offset: 3px; }
+    </style>
   </head>
   <body>
     <div id="root"></div>
+    <a class="concept-tag" href="https://fellermarketing.com/" aria-label="Concept project by Feller Marketing, not a real business">
+      <span>Concept project</span><span aria-hidden="true">·</span><span lang="he" dir="rtl">פרויקט קונספט</span>
+    </a>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

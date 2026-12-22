@@ -227,7 +227,7 @@ function Footer() {
         {/* Bottom bar */}
         <div className="mt-14 flex flex-col items-center gap-4 border-t border-[#f6ecdf]/10 pt-8 sm:flex-row sm:justify-between">
           <p className="text-xs font-light text-[#f2e6d6]/50">
-            © 2026 Noma Coffee. All rights reserved.
+            Concept project by Feller Marketing. Noma Coffee is not a real business.
           </p>
           <ul className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
             {UTILITY_LINKS.map((label) => (
